@@ -4,30 +4,50 @@
 :root{color-scheme:light;--green:#102d25;--paper:#fffaf0;--ink:#172e26;--muted:#4b6259;--line:#d5dbca;--berry:#98283f;--gold:#ffce77}
 *{box-sizing:border-box}body{margin:0;background:#f1f3eb;color:var(--ink);font:1rem/1.5 system-ui,sans-serif}main{max-width:57rem;margin:auto;padding:clamp(.85rem,3vw,2rem)}[hidden]{display:none!important}.hero{position:relative;overflow:hidden;background:var(--green);color:var(--paper);border-radius:1.55rem;padding:clamp(1.3rem,5vw,3rem);display:grid;grid-template-columns:1fr minmax(7rem,11rem);gap:1rem;align-items:center}.hero svg{width:100%;height:auto}.eyebrow{margin:0;color:var(--gold);font-size:.875rem;letter-spacing:.13em;font-weight:800;text-transform:uppercase}h1,h2{font-family:Georgia,serif;line-height:1.08;letter-spacing:-.03em}h1{font-size:clamp(2.6rem,8vw,5.1rem);margin:.42rem 0 .65rem}h2{font-size:clamp(1.65rem,5vw,2.25rem);margin:0}p{margin:.5rem 0}.hero p:last-child{color:#e0e9dd;max-width:30ch}.panel{background:var(--paper);border:1px solid var(--line);border-radius:1.4rem;margin-top:1rem;padding:clamp(1.15rem,4vw,2.15rem)}.head{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap}.badge{background:#e8ecdf;color:#334e42;padding:.3rem .65rem;border-radius:2rem;font-size:.875rem;font-weight:750}.muted{color:var(--muted)}label{display:block;font-weight:750;margin:1.25rem 0 .35rem}form,.bar{display:flex;align-items:stretch;gap:.55rem}input,button,select{font:inherit;min-height:3rem;border-radius:.72rem}input,select{border:1px solid #879c8f;background:white;color:var(--ink);padding:.55rem .7rem;width:100%;min-width:0}select{appearance:none;padding-right:2.5rem;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23172e26' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") right .8rem center / 1.15rem no-repeat}button{border:1px solid transparent;padding:.55rem .85rem;font-weight:750;cursor:pointer;background:var(--green);color:white}button:disabled{background:#e0e6dc;color:#496056;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ac3f16;outline-offset:3px}.primary{background:var(--berry);width:100%;margin-top:.75rem}.outline{background:transparent;color:var(--green);border-color:#879c8f}.mini{background:transparent;color:var(--berry);border-color:#dac9bd;font-size:.875rem;min-height:2.75rem}.status{color:var(--berry);margin:.35rem 0 0}.status:empty{display:none}.empty{padding:1rem;border:1px dashed #b6c1b2;border-radius:.8rem;margin:1rem 0 .3rem}.list{padding:0;margin:1rem 0 .25rem;list-style:none}.list li{display:flex;align-items:center;justify-content:space-between;gap:.65rem;border-bottom:1px solid var(--line);padding:.43rem 0}.list span,#recipient{overflow-wrap:anywhere;min-width:0}.secret{background:var(--green);color:var(--paper);border-radius:1rem;text-align:center;padding:1.1rem;margin-top:1rem}.secret small{color:var(--gold);font-size:.875rem;font-weight:750;display:block}.secret strong{font:800 clamp(1.75rem,6vw,2.6rem)/1.2 Georgia,serif;display:block;margin:.4rem 0 .9rem}.secret button{color:var(--green);background:var(--paper)}.bar{margin-top:1.1rem;flex-wrap:wrap}.hint{font-size:.875rem;margin-top:.7rem}footer{padding:.75rem 0;text-align:center;color:var(--muted);font-size:.875rem}@media(max-width:440px){.hero{grid-template-columns:1fr 4.5rem;gap:.3rem}.hero svg{align-self:start;margin-top:1rem}.hero h1{font-size:2.8rem}}
 .sharing label{margin-top:1rem}.share-row{display:flex;gap:.55rem;align-items:stretch}.share-row button{white-space:nowrap}.bar a{align-self:center;color:var(--green);font-weight:750}.sharing .bar button{max-width:100%}.share-row input{font-size:.875rem}@media(max-width:440px){.share-row{flex-wrap:wrap}.share-row button{min-height:2.75rem}}
+.envelope-links li{display:block;padding:.75rem 0}.envelope-links label{margin:0 0 .35rem;overflow-wrap:anywhere}.envelope-drawer{max-width:37rem;margin-inline:auto}.envelope-drawer strong,.envelope-drawer small{overflow-wrap:anywhere}
 </style></head>
 <body><main>
 <header class="hero"><div><p class="eyebrow">Le tirage de Noël</p><h1>Secret Santa</h1><p>Un cadeau chacun. Le reste est une surprise.</p></div>
 <svg viewBox="0 0 180 158" aria-hidden="true"><g fill="none" stroke="#ffce77" stroke-width="2.5" stroke-linecap="round"><path d="M22 30v22M11 41h22M156 16v22m-11-11h22M148 118v14m-7-7h14M21 112v10m-5-5h10"/><circle cx="127" cy="12" r="2" fill="#ffce77"/></g><g transform="rotate(-10 90 91)"><rect x="44" y="61" width="93" height="76" rx="8" fill="#a9384c"/><rect x="39" y="57" width="103" height="24" rx="6" fill="#c74c60"/><path d="M82 57h17v80H82z" fill="#ffce77"/><path d="M90 57c-17 1-32-3-31-15 1-12 17-11 31 15Zm1 0c17 1 32-3 31-15-1-12-17-11-31 15Z" fill="none" stroke="#ffce77" stroke-width="5" stroke-linejoin="round"/></g></svg>
 </header>
-<section class="panel" id="setup"><div class="head"><h2>Les participants</h2><span class="badge" id="count"></span></div><p class="muted" id="setup-hint">Ajoute au moins deux personnes pour lancer le tirage.</p>
+<section class="panel" id="setup" hidden><div class="head"><h2>Les participants</h2><span class="badge" id="count"></span></div><p class="muted" id="setup-hint">Ajoute au moins deux personnes pour lancer le tirage.</p>
 <div id="editing"><label for="name">Prénom ou nom</label><form id="add"><input id="name" maxlength="60" placeholder="Ex. Camille" autocomplete="off" required><button id="add-button">Ajouter</button></form></div>
 <p class="status" id="error" role="status"></p><p class="empty muted" id="empty">Personne sur la liste pour l’instant.</p><ul class="list" id="players"></ul>
 <button class="primary" id="draw" type="button" disabled>Lancer le tirage</button></section>
+<section class="panel" id="remote-draw" hidden>
+<h2>Tirage à distance</h2>
+<p class="muted" id="remote-hint">Crée une enveloppe par personne, à ouvrir sur son propre appareil.</p>
+<button class="primary" type="button" id="remote-create" disabled>Lancer le tirage à distance</button>
+<p class="status" id="remote-status" role="status"></p>
+<div id="remote-active" hidden>
+<ul class="list envelope-links" id="remote-entries"></ul>
+<p class="status" id="remote-copy-status" role="status"></p>
+<div class="bar"><button class="outline" type="button" id="remote-reset" aria-expanded="false" aria-controls="remote-reset-check">Annuler le tirage à distance</button></div>
+<div class="empty" id="remote-reset-check" hidden><p><strong id="remote-reset-note" tabindex="-1">Annuler ce tirage ?</strong></p><p class="muted">Tous les liens d’enveloppe déjà envoyés cesseront de fonctionner. Tu pourras ensuite modifier la liste et lancer un nouveau tirage.</p><div class="bar"><button class="outline" type="button" id="remote-reset-cancel">Garder ce tirage</button><button type="button" id="remote-reset-confirm">Invalider les enveloppes</button></div></div>
+</div>
+</section>
 <section class="panel" id="result" hidden><div class="head"><h2 id="ready" tabindex="-1">Le tirage est prêt</h2><span class="badge" id="done"></span></div><p class="muted">Passe le téléphone à chaque personne. Elle choisit son nom, regarde qui elle a tiré, puis masque le résultat.</p>
 <label for="person">Je suis…</label><select id="person"></select><button id="reveal" type="button" class="primary" disabled>Ouvrir mon enveloppe</button>
 <div id="secret" class="secret" hidden><small>Tu offres un cadeau à</small><strong id="recipient" aria-live="polite"></strong><button id="hide" type="button">Masquer le résultat</button></div>
 <div class="bar"><button class="outline" type="button" id="reset" aria-expanded="false" aria-controls="reset-check">Revenir à la liste</button></div>
 <div class="empty" id="reset-check" hidden><p><strong id="reset-note" tabindex="-1">Effacer le tirage actuel ?</strong></p><p class="muted">Les noms des participants seront conservés.</p><div class="bar"><button class="outline" type="button" id="reset-cancel">Annuler</button><button type="button" id="reset-confirm">Effacer le tirage et revenir</button></div></div></section>
-<section class="panel sharing" id="sharing"><h2 id="sharing-title">Partager la liste</h2>
+<section class="panel sharing" id="sharing" hidden><h2 id="sharing-title">Partager la liste</h2>
 <p id="sharing-hint" class="muted">Publie une copie de ta liste pour que tes collègues puissent la consulter sans compte.</p>
 <div class="bar" id="publish-actions"><button type="button" id="publish">Publier ma liste</button></div>
 <p class="status" id="sync-status" role="status"></p>
 <div id="links" hidden>
-<label for="read-link">Lien à envoyer aux collègues</label><div class="share-row"><input id="read-link" type="text" autocomplete="off" readonly><button type="button" class="outline" id="copy-read">Copier</button></div>
+<label for="read-link">Lien de consultation de la liste</label><div class="share-row"><input id="read-link" type="text" autocomplete="off" readonly><button type="button" class="outline" id="copy-read">Copier</button></div>
 <label for="write-link">Lien de gestion à garder pour toi</label><div class="share-row"><input id="write-link" type="text" autocomplete="off" readonly><button type="button" class="outline" id="copy-write">Copier</button></div>
 <p class="status" id="copy-status" role="status"></p>
 </div>
 <div class="bar" id="shared-actions" hidden><button class="outline" type="button" id="refresh">Actualiser la liste</button><a id="open-list" hidden>Ouvrir la liste partagée</a><a id="open-local" href="./">Revenir à ma liste locale</a></div>
+</section>
+<section class="panel envelope-drawer" id="envelope" hidden>
+<h2>Mon enveloppe</h2>
+<p class="muted">Garde ce lien pour toi. Toute personne qui l’a peut ouvrir cette enveloppe.</p>
+<button class="primary" type="button" id="envelope-open">Ouvrir mon enveloppe</button>
+<p class="status" id="envelope-status" role="status"></p>
+<div class="secret" id="envelope-secret" hidden><small id="envelope-giver"></small><strong id="envelope-recipient" aria-live="polite" tabindex="-1"></strong><button type="button" id="envelope-hide">Masquer le résultat</button></div>
 </section>
 <footer id="privacy">Les noms et le tirage restent dans ce navigateur. Aucun message n’est envoyé.</footer></main>
 <script>
@@ -38,6 +58,14 @@ const legacyKey='secret-santa-v1';
 const linksKey='secret-santa-shared-links-v1';
 const maxSharedNames=150;
 const linkPattern=/^#(liste|organiser)=([\w-]{43})\.([\w-]{43})(?:\.([\w-]{43}))?$/;
+const tokenPattern=/^[\w-]{43}$/;
+const envelopePattern=/^#enveloppe=([\w-]{43})\.([\w-]{43})\.(0|[1-9][0-9]{0,2})\.([\w-]{43})$/;
+
+function parseEnvelope(hash){
+  const match=envelopePattern.exec(hash);
+  if(!match||Number(match[3])>=maxSharedNames)return null;
+  return {room:match[1],draw:match[2],index:Number(match[3]),key:match[4]};
+}
 
 function parseLink(hash){
   const match=linkPattern.exec(hash);
@@ -46,15 +74,21 @@ function parseLink(hash){
 }
 
 const access=parseLink(location.hash);
+const envelopeAccess=parseEnvelope(location.hash);
+const envelopePage=/^#enveloppe(?:=|$)/.test(location.hash);
 const invalidLink=!access&&/^#(?:liste|organiser)(?:=|$)/.test(location.hash);
 const organizer=access?.role==='organiser';
-const isLocal=!access&&!invalidLink;
+const isLocal=!access&&!invalidLink&&!envelopePage;
 const drawKey=organizer?`${legacyKey}-tirage-${access.room}`:legacyKey;
 const state={names:[],pairs:null,seen:[]};
 let sharedList=null;
 let connected=false;
 let busy=false;
 let localLinks=null;
+let remoteDraw=null;
+let remoteKnown=false;
+let renderedRemoteDraw=null;
+let envelopeRequest=0;
 
 function stored(key){try{return JSON.parse(localStorage.getItem(key))}catch{return null}}
 if(isLocal||organizer){
@@ -91,22 +125,20 @@ function showLinks(links){
   }
 }
 
-async function copyLink(id){
-  const input=by(id);
+async function copyInput(input,status){
   try{
     await navigator.clipboard.writeText(input.value);
-    by('copy-status').textContent='Lien copié.';
+    status.textContent='Lien copié.';
   }catch{
     input.focus();input.select();
-    by('copy-status').textContent='Copie le lien sélectionné.';
+    status.textContent='Copie le lien sélectionné.';
   }
 }
 
-async function requestList(method,body){
+async function requestApi(path,method,key,body){
   const headers={};
-  if(access)headers.Authorization=`Bearer ${access.key}`;
+  if(key)headers.Authorization=`Bearer ${key}`;
   if(body)headers['Content-Type']='application/json';
-  const path=access?`/v1/rooms/${access.room}`:'/v1/rooms';
   const response=await fetch(`${apiOrigin}${path}`,{
     method,headers,body:body?JSON.stringify(body):undefined,
     credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(12000)
@@ -115,12 +147,207 @@ async function requestList(method,body){
   return {response,data};
 }
 
+function requestList(method,body){
+  const path=access?`/v1/rooms/${access.room}`:'/v1/rooms';
+  return requestApi(path,method,access?.key,body);
+}
+
+function requestDraw(method,body){
+  return requestApi(`/v1/rooms/${access.room}/draw`,method,access.key,body);
+}
+
 function isList(data){
   return Array.isArray(data?.names)&&data.names.every(name=>typeof name==='string')&&Number.isSafeInteger(data.revision);
 }
 
-function beginRequest(){busy=true;by('refresh').disabled=true;by('publish').disabled=true;if(!state.pairs)renderSetup()}
-function finishRequest(){busy=false;by('refresh').disabled=false;by('publish').disabled=false;if(!state.pairs)renderSetup()}
+function saveRemoteState(data){
+  if(!Array.isArray(data?.entries))throw new Error('draw');
+  if(data.draw===null&&data.entries.length===0){
+    remoteDraw=null;
+  }else if(typeof data.draw==='string'&&tokenPattern.test(data.draw)&&data.entries.length>=2&&data.entries.length<=maxSharedNames&&
+    data.entries.every((entry,index)=>entry?.index===index&&typeof entry.giver==='string'&&typeof entry.key==='string'&&tokenPattern.test(entry.key))){
+    remoteDraw=data;
+  }else{
+    throw new Error('draw');
+  }
+  remoteKnown=true;
+}
+
+async function refreshRemoteDraw(){
+  try{
+    const {response,data}=await requestDraw('GET');
+    if(!response.ok)throw new Error('read draw');
+    saveRemoteState(data);
+    by('remote-status').textContent='';
+  }catch{
+    remoteKnown=false;
+    by('remote-status').textContent='Impossible de vérifier le tirage. Actualise la liste pour réessayer.';
+  }
+}
+
+function showRemoteReset(show){
+  by('remote-reset-check').hidden=!show;
+  by('remote-reset').setAttribute('aria-expanded',String(show));
+}
+
+function renderRemoteDraw(){
+  if(!organizer)return;
+  const active=remoteKnown&&remoteDraw;
+  by('remote-create').hidden=Boolean(active);
+  by('remote-create').disabled=busy||!connected||!remoteKnown||participantNames().length<2;
+  by('remote-active').hidden=!active;
+  by('remote-reset').disabled=busy;
+  by('remote-reset-confirm').disabled=busy;
+  by('remote-reset-cancel').disabled=busy;
+  by('remote-hint').textContent=active
+    ? 'Envoie à chaque personne uniquement le lien à côté de son nom.'
+    : state.pairs
+      ? 'Un tirage à distance génère de nouvelles attributions. Le tirage sur ce téléphone reste disponible.'
+      : 'Crée une enveloppe par personne, à ouvrir sur son propre appareil.';
+
+  const drawId=active?remoteDraw.draw:null;
+  if(drawId===renderedRemoteDraw)return;
+  renderedRemoteDraw=drawId;
+  showRemoteReset(false);
+  by('remote-copy-status').textContent='';
+  by('remote-entries').replaceChildren();
+  if(!active)return;
+
+  for(const entry of active.entries){
+    const item=document.createElement('li');
+    const label=document.createElement('label');
+    const row=document.createElement('div');
+    const link=document.createElement('input');
+    const copy=document.createElement('button');
+    link.id=`remote-link-${entry.index}`;
+    link.type='text';link.readOnly=true;link.autocomplete='off';
+    link.value=shareUrl(`enveloppe=${access.room}.${drawId}.${entry.index}.${entry.key}`);
+    label.htmlFor=link.id;
+    label.textContent=entry.giver;
+    row.className='share-row';
+    copy.type='button';copy.className='outline';copy.textContent='Copier le lien';
+    copy.setAttribute('aria-label',`Copier le lien pour ${entry.giver}`);
+    copy.onclick=()=>{
+      if(!busy&&remoteKnown&&remoteDraw?.draw===drawId)copyInput(link,by('remote-copy-status'));
+    };
+    row.append(link,copy);item.append(label,row);by('remote-entries').append(item);
+  }
+}
+
+async function createRemoteDraw(){
+  if(!organizer||!canEdit()||participantNames().length<2)return;
+  beginRequest();
+  by('remote-status').textContent='Création des enveloppes…';
+  try{
+    const {response,data}=await requestDraw('POST',{revision:sharedList.revision});
+    if(response.status===409){
+      if(isList(data))sharedList=data;
+      await refreshRemoteDraw();
+      by('remote-status').textContent='La liste a changé. Vérifie les noms avant de lancer le tirage.';
+      return;
+    }
+    if(!response.ok)throw new Error('create draw');
+    saveRemoteState(data);
+    by('remote-status').textContent='Les enveloppes sont prêtes.';
+  }catch{
+    remoteKnown=false;
+    by('remote-status').textContent='Impossible de confirmer le tirage. Actualise la liste pour retrouver les enveloppes si elles ont été créées.';
+  }finally{finishRequest()}
+}
+
+async function resetRemoteDraw(){
+  if(!organizer||busy||!remoteKnown||!remoteDraw||by('remote-reset-check').hidden)return;
+  const draw=remoteDraw.draw;
+  beginRequest();
+  by('remote-status').textContent='Annulation du tirage…';
+  try{
+    const {response,data}=await requestDraw('DELETE',{draw});
+    if(response.status===409||response.status===404){
+      if(isList(data))sharedList=data;
+      await refreshRemoteDraw();
+      showRemoteReset(false);
+      by('remote-status').textContent='Le tirage a changé. Actualise la liste avant de continuer.';
+      return;
+    }
+    if(!response.ok||!isList(data))throw new Error('reset draw');
+    sharedList=data;
+    saveRemoteState({draw:null,entries:[]});
+    by('remote-status').textContent='Tirage annulé. Les anciens liens sont invalides.';
+  }catch{
+    remoteKnown=false;
+    by('remote-status').textContent='Impossible de confirmer l’annulation. Actualise la liste avant de continuer.';
+  }finally{finishRequest()}
+}
+
+function configureRemoteDraw(){
+  by('remote-draw').hidden=false;
+  by('remote-status').textContent='Vérification du tirage…';
+  by('remote-create').onclick=createRemoteDraw;
+  by('remote-reset').onclick=()=>{
+    showRemoteReset(true);
+    by('remote-reset-note').focus();
+  };
+  by('remote-reset-cancel').onclick=()=>{showRemoteReset(false);by('remote-reset').focus()};
+  by('remote-reset-confirm').onclick=resetRemoteDraw;
+  by('remote-reset-check').addEventListener('keydown',e=>{
+    if(e.key==='Escape'&&!busy){e.preventDefault();by('remote-reset-cancel').click()}
+  });
+}
+
+function hideEnvelope(){
+  envelopeRequest+=1;
+  by('envelope-secret').hidden=true;
+  by('envelope-giver').textContent='';
+  by('envelope-recipient').textContent='';
+  by('envelope-open').hidden=!envelopeAccess;
+  by('envelope-open').disabled=false;
+  if(envelopeAccess)by('envelope-status').textContent='';
+}
+
+async function openEnvelope(){
+  const button=by('envelope-open');
+  if(!envelopeAccess||button.disabled||button.hidden)return;
+  const request=++envelopeRequest;
+  const {room,draw,index,key}=envelopeAccess;
+  button.disabled=true;
+  by('envelope-status').textContent='Ouverture de ton enveloppe…';
+  try{
+    const {response,data}=await requestApi(`/v1/rooms/${room}/draw/${draw}/envelopes/${index}`,'GET',key);
+    if(request!==envelopeRequest)return;
+    if(response.status===404){
+      by('envelope-status').textContent='Cette enveloppe est indisponible. Demande à l’organisateur un nouveau lien.';
+      return;
+    }
+    if(!response.ok||typeof data?.giver!=='string'||typeof data.recipient!=='string')throw new Error('read envelope');
+    if(document.hidden){hideEnvelope();return}
+    by('envelope-status').textContent='';
+    by('envelope-giver').textContent=`${data.giver}, tu offres un cadeau à`;
+    by('envelope-recipient').textContent=data.recipient;
+    by('envelope-secret').hidden=false;
+    button.hidden=true;
+    by('envelope-recipient').focus();
+  }catch{
+    if(request===envelopeRequest)by('envelope-status').textContent='Impossible d’ouvrir l’enveloppe. Réessaie dans un instant.';
+  }finally{
+    if(request===envelopeRequest)button.disabled=false;
+  }
+}
+
+function configureEnvelope(){
+  by('setup').hidden=true;by('sharing').hidden=true;
+  by('envelope').hidden=false;
+  by('privacy').textContent='Le résultat n’est pas enregistré dans ce navigateur.';
+  by('envelope-open').hidden=!envelopeAccess;
+  if(!envelopeAccess){
+    by('envelope-status').textContent='Ce lien est incomplet. Demande à l’organisateur de le renvoyer.';
+    return;
+  }
+  by('envelope-open').onclick=openEnvelope;
+  by('envelope-hide').onclick=()=>{hideEnvelope();by('envelope-open').focus()};
+}
+
+function beginRequest(){busy=true;by('refresh').disabled=true;by('publish').disabled=true;if(!state.pairs)renderSetup();renderRemoteDraw()}
+function finishRequest(){busy=false;by('refresh').disabled=false;by('publish').disabled=false;if(!state.pairs)renderSetup();renderRemoteDraw()}
 
 async function refreshList(){
   if(!access||busy)return;
@@ -129,13 +356,16 @@ async function refreshList(){
     const {response,data}=await requestList('GET');
     if(response.status===404){
       sharedList=null;connected=false;
+      remoteKnown=false;
       by('sync-status').textContent='Ce lien est invalide ou la liste est indisponible.';
       return;
     }
     if(!response.ok||!isList(data))throw new Error('read');
     sharedList=data;connected=true;by('sync-status').textContent='';
+    if(organizer)await refreshRemoteDraw();
   }catch{
     connected=false;
+    remoteKnown=false;
     by('sync-status').textContent=sharedList?'Dernière liste chargée. Actualise pour te reconnecter.':'Impossible de charger la liste. Réessaie avec Actualiser la liste.';
   }finally{finishRequest()}
 }
@@ -162,14 +392,19 @@ async function publishList(){
 
 async function changeNames(names){
   if(isLocal){state.names=names;save();renderSetup();return true}
-  if(!organizer||!connected||busy)return false;
+  if(!organizer||!canEdit())return false;
   if(names.length>maxSharedNames){by('error').textContent=`Une liste partagée peut contenir ${maxSharedNames} personnes au maximum.`;return false}
   beginRequest();
   try{
     const {response,data}=await requestList('PUT',{names,revision:sharedList.revision});
     if(response.status===409&&isList(data)){
       sharedList=data;
-      by('error').textContent='La liste a changé sur un autre appareil. Vérifie-la avant de réessayer.';
+      if(data.error==='draw_active'){
+        await refreshRemoteDraw();
+        by('error').textContent='Annule le tirage à distance pour modifier la liste.';
+      }else{
+        by('error').textContent='La liste a changé sur un autre appareil. Vérifie-la avant de réessayer.';
+      }
       return false;
     }
     if(!response.ok||!isList(data))throw new Error('write');
@@ -182,23 +417,28 @@ async function changeNames(names){
 }
 
 function participantNames(){return isLocal?state.names:sharedList?.names??[]}
-function canEdit(){return !busy&&(isLocal||(organizer&&connected))}
+function canEdit(){return !busy&&(isLocal||(organizer&&connected&&remoteKnown&&!remoteDraw))}
 
 function configureSharing(){
+  by('sharing').hidden=false;
   by('editing').hidden=!isLocal&&!organizer;
   by('draw').hidden=!isLocal&&!organizer;
   by('publish').onclick=publishList;
   by('refresh').onclick=refreshList;
-  by('copy-read').onclick=()=>copyLink('read-link');
-  by('copy-write').onclick=()=>copyLink('write-link');
+  by('copy-read').onclick=()=>copyInput(by('read-link'),by('copy-status'));
+  by('copy-write').onclick=()=>copyInput(by('write-link'),by('copy-status'));
   if(isLocal){if(localLinks)showLinks(localLinks);return}
   by('sharing-title').textContent='Liste partagée';
   by('sharing-hint').textContent=organizer?'Les ajouts et retraits sont visibles sur les autres appareils.':'Tu peux consulter la liste envoyée par l’organisateur.';
   by('setup-hint').textContent=organizer?'Ajoute au moins deux personnes pour lancer le tirage.':'Consultation uniquement';
-  by('privacy').textContent=organizer?'Seule la liste de noms est partagée. Le tirage reste dans ce navigateur.':'Toute personne qui reçoit ce lien peut consulter la liste.';
+  by('privacy').textContent=organizer?'Chaque lien d’enveloppe permet d’afficher un seul résultat.':'Toute personne qui reçoit ce lien peut consulter la liste.';
   by('publish-actions').hidden=true;
   by('shared-actions').hidden=false;
-  if(organizer)showLinks(access);
+  if(organizer){
+    showLinks(access);
+    configureRemoteDraw();
+    by('draw').textContent='Lancer le tirage sur ce téléphone';
+  }
   if(invalidLink){
     by('refresh').hidden=true;
     by('sync-status').textContent='Ce lien est invalide. Demande à l’organisateur de le renvoyer.';
@@ -206,7 +446,7 @@ function configureSharing(){
   }
   by('sync-status').textContent='Chargement de la liste…';
   refreshList();
-  window.setInterval(()=>{if(!document.hidden&&!state.pairs)refreshList()},30000);
+  window.setInterval(()=>{if(!document.hidden&&(organizer||!state.pairs))refreshList()},30000);
 }
 
 function randomInt(n){const vals=new Uint32Array(1), limit=4294967296-(4294967296%n);do{crypto.getRandomValues(vals)}while(vals[0]>=limit);return vals[0]%n}
@@ -215,6 +455,9 @@ const nameKey=s=>s.trim().replace(/\s+/g,' ').normalize('NFC').toLocaleLowerCase
 function renderSetup(){
   const names=participantNames(),count=names.length;
   const available=isLocal||Boolean(sharedList);
+  if(organizer)by('setup-hint').textContent=remoteKnown&&remoteDraw
+    ? 'Pour modifier la liste, annule d’abord le tirage à distance.'
+    : 'Ajoute au moins deux personnes pour lancer le tirage.';
   by('count').hidden=!available;
   by('count').textContent=count+(count===1?' participant':' participants');
   by('empty').hidden=!available||count>0;
@@ -243,7 +486,7 @@ function renderSetup(){
 }
 function hide(){by('secret').hidden=true;by('recipient').textContent='';by('person').selectedIndex=0;by('person').disabled=false;by('reveal').hidden=false;by('reveal').disabled=true}
 function progress(){const n=state.seen.length;by('done').textContent=n+' sur '+state.names.length+' ouverts'}
-function render(){const ready=!!state.pairs;by('setup').hidden=ready;by('result').hidden=!ready;if(!ready){renderSetup();return}const sel=by('person');sel.replaceChildren(new Option('Choisir mon nom',''));state.names.forEach((s,i)=>sel.add(new Option(s,String(i))));hide();progress()}
+function render(){const ready=!!state.pairs;by('setup').hidden=ready;by('result').hidden=!ready;renderRemoteDraw();if(!ready){renderSetup();return}const sel=by('person');sel.replaceChildren(new Option('Choisir mon nom',''));state.names.forEach((s,i)=>sel.add(new Option(s,String(i))));hide();progress()}
 by('name').addEventListener('input',()=>{by('error').textContent=''});
 by('add').addEventListener('submit',async e=>{
   e.preventDefault();if(!canEdit())return;
@@ -267,9 +510,16 @@ by('reset').onclick=()=>{hide();showReset(true);by('reset-note').focus();by('res
 by('reset-cancel').onclick=()=>{showReset(false);by('reset').focus()};
 by('reset-confirm').onclick=()=>{if(!state.pairs||by('reset-check').hidden)return;showReset(false);state.pairs=null;state.seen=[];save();render();if(organizer)refreshList();by('name').focus()};
 by('reset-check').addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();by('reset-cancel').click()}});
-document.addEventListener('visibilitychange',()=>{if(document.hidden&&state.pairs)hide();if(!document.hidden&&access&&!state.pairs)refreshList()});
-window.addEventListener('pagehide',()=>{if(state.pairs)hide()});
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden){
+    if(envelopePage)hideEnvelope();
+    if(state.pairs)hide();
+  }else if(access&&(organizer||!state.pairs)){
+    refreshList();
+  }
+});
+window.addEventListener('pagehide',()=>{if(envelopePage)hideEnvelope();if(state.pairs)hide()});
 window.addEventListener('hashchange',()=>location.reload());
-configureSharing();
-render();
+if(envelopePage)configureEnvelope();
+else{configureSharing();render()}
 </script></body></html>
