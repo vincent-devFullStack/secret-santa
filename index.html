@@ -1,15 +1,16 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Organise ton tirage du Secret Santa sur ton téléphone."><meta name="theme-color" content="#102d25"><title>Secret Santa · Le tirage de Noël</title>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Organise ton tirage du Secret Santa sur ton téléphone."><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#102d25"><title>Secret Santa · Le tirage de Noël</title>
 <style>
 :root{color-scheme:light;--green:#102d25;--paper:#fffaf0;--ink:#172e26;--muted:#4b6259;--line:#d5dbca;--berry:#98283f;--gold:#ffce77}
 *{box-sizing:border-box}body{margin:0;background:#f1f3eb;color:var(--ink);font:1rem/1.5 system-ui,sans-serif}main{max-width:57rem;margin:auto;padding:clamp(.85rem,3vw,2rem)}[hidden]{display:none!important}.hero{position:relative;overflow:hidden;background:var(--green);color:var(--paper);border-radius:1.55rem;padding:clamp(1.3rem,5vw,3rem);display:grid;grid-template-columns:1fr minmax(7rem,11rem);gap:1rem;align-items:center}.hero svg{width:100%;height:auto}.eyebrow{margin:0;color:var(--gold);font-size:.875rem;letter-spacing:.13em;font-weight:800;text-transform:uppercase}h1,h2{font-family:Georgia,serif;line-height:1.08;letter-spacing:-.03em}h1{font-size:clamp(2.6rem,8vw,5.1rem);margin:.42rem 0 .65rem}h2{font-size:clamp(1.65rem,5vw,2.25rem);margin:0}p{margin:.5rem 0}.hero p:last-child{color:#e0e9dd;max-width:30ch}.panel{background:var(--paper);border:1px solid var(--line);border-radius:1.4rem;margin-top:1rem;padding:clamp(1.15rem,4vw,2.15rem)}.head{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap}.badge{background:#e8ecdf;color:#334e42;padding:.3rem .65rem;border-radius:2rem;font-size:.875rem;font-weight:750}.muted{color:var(--muted)}label{display:block;font-weight:750;margin:1.25rem 0 .35rem}form,.bar{display:flex;align-items:stretch;gap:.55rem}input,button,select{font:inherit;min-height:3rem;border-radius:.72rem}input,select{border:1px solid #879c8f;background:white;color:var(--ink);padding:.55rem .7rem;width:100%;min-width:0}select{appearance:none;padding-right:2.5rem;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23172e26' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") right .8rem center / 1.15rem no-repeat}button{border:1px solid transparent;padding:.55rem .85rem;font-weight:750;cursor:pointer;background:var(--green);color:white}button:disabled{background:#e0e6dc;color:#496056;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ac3f16;outline-offset:3px}.primary{background:var(--berry);width:100%;margin-top:.75rem}.outline{background:transparent;color:var(--green);border-color:#879c8f}.mini{background:transparent;color:var(--berry);border-color:#dac9bd;font-size:.875rem;min-height:2.75rem}.status{color:var(--berry);margin:.35rem 0 0}.status:empty{display:none}.empty{padding:1rem;border:1px dashed #b6c1b2;border-radius:.8rem;margin:1rem 0 .3rem}.list{padding:0;margin:1rem 0 .25rem;list-style:none}.list li{display:flex;align-items:center;justify-content:space-between;gap:.65rem;border-bottom:1px solid var(--line);padding:.43rem 0}.list span,#recipient{overflow-wrap:anywhere;min-width:0}.secret{background:var(--green);color:var(--paper);border-radius:1rem;text-align:center;padding:1.1rem;margin-top:1rem}.secret small{color:var(--gold);font-size:.875rem;font-weight:750;display:block}.secret strong{font:800 clamp(1.75rem,6vw,2.6rem)/1.2 Georgia,serif;display:block;margin:.4rem 0 .9rem}.secret button{color:var(--green);background:var(--paper)}.bar{margin-top:1.1rem;flex-wrap:wrap}.hint{font-size:.875rem;margin-top:.7rem}footer{padding:.75rem 0;text-align:center;color:var(--muted);font-size:.875rem}@media(max-width:440px){.hero{grid-template-columns:1fr 4.5rem;gap:.3rem}.hero svg{align-self:start;margin-top:1rem}.hero h1{font-size:2.8rem}}
+.sharing label{margin-top:1rem}.share-row{display:flex;gap:.55rem;align-items:stretch}.share-row button{white-space:nowrap}.bar a{align-self:center;color:var(--green);font-weight:750}.sharing .bar button{max-width:100%}.share-row input{font-size:.875rem}@media(max-width:440px){.share-row{flex-wrap:wrap}.share-row button{min-height:2.75rem}}
 </style></head>
 <body><main>
 <header class="hero"><div><p class="eyebrow">Le tirage de Noël</p><h1>Secret Santa</h1><p>Un cadeau chacun. Le reste est une surprise.</p></div>
 <svg viewBox="0 0 180 158" aria-hidden="true"><g fill="none" stroke="#ffce77" stroke-width="2.5" stroke-linecap="round"><path d="M22 30v22M11 41h22M156 16v22m-11-11h22M148 118v14m-7-7h14M21 112v10m-5-5h10"/><circle cx="127" cy="12" r="2" fill="#ffce77"/></g><g transform="rotate(-10 90 91)"><rect x="44" y="61" width="93" height="76" rx="8" fill="#a9384c"/><rect x="39" y="57" width="103" height="24" rx="6" fill="#c74c60"/><path d="M82 57h17v80H82z" fill="#ffce77"/><path d="M90 57c-17 1-32-3-31-15 1-12 17-11 31 15Zm1 0c17 1 32-3 31-15-1-12-17-11-31 15Z" fill="none" stroke="#ffce77" stroke-width="5" stroke-linejoin="round"/></g></svg>
 </header>
-<section class="panel" id="setup"><div class="head"><h2>Les participants</h2><span class="badge" id="count"></span></div><p class="muted">Ajoute au moins deux personnes pour lancer le tirage.</p>
-<label for="name">Prénom ou nom</label><form id="add"><input id="name" maxlength="60" placeholder="Ex. Camille" autocomplete="off" required><button>Ajouter</button></form>
+<section class="panel" id="setup"><div class="head"><h2>Les participants</h2><span class="badge" id="count"></span></div><p class="muted" id="setup-hint">Ajoute au moins deux personnes pour lancer le tirage.</p>
+<div id="editing"><label for="name">Prénom ou nom</label><form id="add"><input id="name" maxlength="60" placeholder="Ex. Camille" autocomplete="off" required><button id="add-button">Ajouter</button></form></div>
 <p class="status" id="error" role="status"></p><p class="empty muted" id="empty">Personne sur la liste pour l’instant.</p><ul class="list" id="players"></ul>
 <button class="primary" id="draw" type="button" disabled>Lancer le tirage</button></section>
 <section class="panel" id="result" hidden><div class="head"><h2 id="ready" tabindex="-1">Le tirage est prêt</h2><span class="badge" id="done"></span></div><p class="muted">Passe le téléphone à chaque personne. Elle choisit son nom, regarde qui elle a tiré, puis masque le résultat.</p>
@@ -17,33 +18,258 @@
 <div id="secret" class="secret" hidden><small>Tu offres un cadeau à</small><strong id="recipient" aria-live="polite"></strong><button id="hide" type="button">Masquer le résultat</button></div>
 <div class="bar"><button class="outline" type="button" id="reset" aria-expanded="false" aria-controls="reset-check">Revenir à la liste</button></div>
 <div class="empty" id="reset-check" hidden><p><strong id="reset-note" tabindex="-1">Effacer le tirage actuel ?</strong></p><p class="muted">Les noms des participants seront conservés.</p><div class="bar"><button class="outline" type="button" id="reset-cancel">Annuler</button><button type="button" id="reset-confirm">Effacer le tirage et revenir</button></div></div></section>
+<section class="panel sharing" id="sharing"><h2 id="sharing-title">Partager la liste</h2>
+<p id="sharing-hint" class="muted">Publie une copie de ta liste pour que tes collègues puissent la consulter sans compte.</p>
+<div class="bar" id="publish-actions"><button type="button" id="publish">Publier ma liste</button></div>
+<p class="status" id="sync-status" role="status"></p>
+<div id="links" hidden>
+<label for="read-link">Lien à envoyer aux collègues</label><div class="share-row"><input id="read-link" type="text" autocomplete="off" readonly><button type="button" class="outline" id="copy-read">Copier</button></div>
+<label for="write-link">Lien de gestion à garder pour toi</label><div class="share-row"><input id="write-link" type="text" autocomplete="off" readonly><button type="button" class="outline" id="copy-write">Copier</button></div>
+<p class="status" id="copy-status" role="status"></p>
+</div>
+<div class="bar" id="shared-actions" hidden><button class="outline" type="button" id="refresh">Actualiser la liste</button><a id="open-list" hidden>Ouvrir la liste partagée</a><a id="open-local" href="./">Revenir à ma liste locale</a></div>
+</section>
 <footer id="privacy">Les noms et le tirage restent dans ce navigateur. Aucun message n’est envoyé.</footer></main>
 <script>
 'use strict';
 const by=id=>document.getElementById(id);
-const key='secret-santa-v1';
-let state={names:[],pairs:null,seen:[]};
-try{const saved=JSON.parse(localStorage.getItem(key));if(saved&&Array.isArray(saved.names)&&Array.isArray(saved.seen))state=saved}catch{}
-function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{by('privacy').textContent='Le stockage est indisponible : la liste et le tirage seront perdus si tu fermes la page.'}}
+const apiOrigin='https://secret-santa-liste-api.vincentsilvestri38.chatgpt.site';
+const legacyKey='secret-santa-v1';
+const linksKey='secret-santa-shared-links-v1';
+const maxSharedNames=150;
+const linkPattern=/^#(liste|organiser)=([\w-]{43})\.([\w-]{43})(?:\.([\w-]{43}))?$/;
+
+function parseLink(hash){
+  const match=linkPattern.exec(hash);
+  if(!match||((match[1]==='organiser')!==Boolean(match[4])))return null;
+  return {room:match[2],role:match[1],key:match[3],readKey:match[4]};
+}
+
+const access=parseLink(location.hash);
+const invalidLink=!access&&/^#(?:liste|organiser)(?:=|$)/.test(location.hash);
+const organizer=access?.role==='organiser';
+const isLocal=!access&&!invalidLink;
+const drawKey=organizer?`${legacyKey}-tirage-${access.room}`:legacyKey;
+const state={names:[],pairs:null,seen:[]};
+let sharedList=null;
+let connected=false;
+let busy=false;
+let localLinks=null;
+
+function stored(key){try{return JSON.parse(localStorage.getItem(key))}catch{return null}}
+if(isLocal||organizer){
+  const saved=stored(drawKey);
+  if(saved&&Array.isArray(saved.names)&&Array.isArray(saved.seen))Object.assign(state,saved);
+}
+if(isLocal){
+  const saved=stored(linksKey);
+  const roomLink=saved&&parseLink(saved);
+  if(roomLink?.role==='organiser')localLinks=roomLink;
+}
+
+function save(){
+  try{localStorage.setItem(drawKey,JSON.stringify(state))}
+  catch{by('privacy').textContent='Le stockage du navigateur est indisponible. Le tirage en cours sera perdu à la fermeture de la page.'}
+}
+
+function shareUrl(hash){const url=new URL(location.href);url.search='';url.hash=hash;return url.href}
+
+function showLinks(links){
+  by('links').hidden=false;
+  by('read-link').value=shareUrl(`liste=${links.room}.${links.readKey}`);
+  by('write-link').value=shareUrl(`organiser=${links.room}.${links.key}.${links.readKey}`);
+  if(isLocal){
+    by('publish-actions').hidden=true;
+    by('sharing-hint').textContent='Pour modifier la liste que tes collègues consultent, ouvre le lien de gestion.';
+    by('privacy').textContent='Une copie de la liste est partagée. Ton tirage reste dans ce navigateur.';
+    by('shared-actions').hidden=false;
+    by('open-list').hidden=false;
+    by('open-list').textContent='Ouvrir la gestion de la liste';
+    by('open-list').href=by('write-link').value;
+    by('refresh').hidden=true;
+    by('open-local').hidden=true;
+  }
+}
+
+async function copyLink(id){
+  const input=by(id);
+  try{
+    await navigator.clipboard.writeText(input.value);
+    by('copy-status').textContent='Lien copié.';
+  }catch{
+    input.focus();input.select();
+    by('copy-status').textContent='Copie le lien sélectionné.';
+  }
+}
+
+async function requestList(method,body){
+  const headers={};
+  if(access)headers.Authorization=`Bearer ${access.key}`;
+  if(body)headers['Content-Type']='application/json';
+  const path=access?`/v1/rooms/${access.room}`:'/v1/rooms';
+  const response=await fetch(`${apiOrigin}${path}`,{
+    method,headers,body:body?JSON.stringify(body):undefined,
+    credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(12000)
+  });
+  const data=await response.json();
+  return {response,data};
+}
+
+function isList(data){
+  return Array.isArray(data?.names)&&data.names.every(name=>typeof name==='string')&&Number.isSafeInteger(data.revision);
+}
+
+function beginRequest(){busy=true;by('refresh').disabled=true;by('publish').disabled=true;if(!state.pairs)renderSetup()}
+function finishRequest(){busy=false;by('refresh').disabled=false;by('publish').disabled=false;if(!state.pairs)renderSetup()}
+
+async function refreshList(){
+  if(!access||busy)return;
+  beginRequest();
+  try{
+    const {response,data}=await requestList('GET');
+    if(response.status===404){
+      sharedList=null;connected=false;
+      by('sync-status').textContent='Ce lien est invalide ou la liste est indisponible.';
+      return;
+    }
+    if(!response.ok||!isList(data))throw new Error('read');
+    sharedList=data;connected=true;by('sync-status').textContent='';
+  }catch{
+    connected=false;
+    by('sync-status').textContent=sharedList?'Dernière liste chargée. Actualise pour te reconnecter.':'Impossible de charger la liste. Réessaie avec Actualiser la liste.';
+  }finally{finishRequest()}
+}
+
+async function publishList(){
+  if(!isLocal||busy||localLinks)return;
+  if(state.names.length>maxSharedNames){by('sync-status').textContent=`Une liste partagée peut contenir ${maxSharedNames} personnes au maximum.`;return}
+  beginRequest();
+  by('sync-status').textContent='Publication de la liste…';
+  try{
+    const {response,data}=await requestList('POST',{names:[...state.names]});
+    const hash=`#organiser=${data.room}.${data.writeKey}.${data.readKey}`;
+    const links=parseLink(hash);
+    if(!response.ok||!links||!isList(data))throw new Error('publish');
+    localLinks=links;
+    showLinks(links);
+    by('sync-status').textContent='Liste publiée.';
+    try{localStorage.setItem(linksKey,JSON.stringify(hash))}
+    catch{by('sync-status').textContent='Liste publiée. Copie le lien de gestion avant de fermer cette page.'}
+    by('read-link').focus();
+  }catch{by('sync-status').textContent='La publication a échoué. Réessaie. Ta liste locale est toujours disponible.'}
+  finally{finishRequest()}
+}
+
+async function changeNames(names){
+  if(isLocal){state.names=names;save();renderSetup();return true}
+  if(!organizer||!connected||busy)return false;
+  if(names.length>maxSharedNames){by('error').textContent=`Une liste partagée peut contenir ${maxSharedNames} personnes au maximum.`;return false}
+  beginRequest();
+  try{
+    const {response,data}=await requestList('PUT',{names,revision:sharedList.revision});
+    if(response.status===409&&isList(data)){
+      sharedList=data;
+      by('error').textContent='La liste a changé sur un autre appareil. Vérifie-la avant de réessayer.';
+      return false;
+    }
+    if(!response.ok||!isList(data))throw new Error('write');
+    sharedList=data;return true;
+  }catch{
+    connected=false;
+    by('error').textContent='Impossible de confirmer la modification. Actualise la liste avant de réessayer.';
+    return false;
+  }finally{finishRequest()}
+}
+
+function participantNames(){return isLocal?state.names:sharedList?.names??[]}
+function canEdit(){return !busy&&(isLocal||(organizer&&connected))}
+
+function configureSharing(){
+  by('editing').hidden=!isLocal&&!organizer;
+  by('draw').hidden=!isLocal&&!organizer;
+  by('publish').onclick=publishList;
+  by('refresh').onclick=refreshList;
+  by('copy-read').onclick=()=>copyLink('read-link');
+  by('copy-write').onclick=()=>copyLink('write-link');
+  if(isLocal){if(localLinks)showLinks(localLinks);return}
+  by('sharing-title').textContent='Liste partagée';
+  by('sharing-hint').textContent=organizer?'Les ajouts et retraits sont visibles sur les autres appareils.':'Tu peux consulter la liste envoyée par l’organisateur.';
+  by('setup-hint').textContent=organizer?'Ajoute au moins deux personnes pour lancer le tirage.':'Consultation uniquement';
+  by('privacy').textContent=organizer?'Seule la liste de noms est partagée. Le tirage reste dans ce navigateur.':'Toute personne qui reçoit ce lien peut consulter la liste.';
+  by('publish-actions').hidden=true;
+  by('shared-actions').hidden=false;
+  if(organizer)showLinks(access);
+  if(invalidLink){
+    by('refresh').hidden=true;
+    by('sync-status').textContent='Ce lien est invalide. Demande à l’organisateur de le renvoyer.';
+    return;
+  }
+  by('sync-status').textContent='Chargement de la liste…';
+  refreshList();
+  window.setInterval(()=>{if(!document.hidden&&!state.pairs)refreshList()},30000);
+}
+
 function randomInt(n){const vals=new Uint32Array(1), limit=4294967296-(4294967296%n);do{crypto.getRandomValues(vals)}while(vals[0]>=limit);return vals[0]%n}
 function drawPairs(n){if(n<2)throw new Error('Deux participants minimum');let x;do{x=Array.from({length:n},(_,i)=>i);for(let i=n-1;i>0;i--){const j=randomInt(i+1);[x[i],x[j]]=[x[j],x[i]]}}while(x.some((v,i)=>v===i));return x}
 const nameKey=s=>s.trim().replace(/\s+/g,' ').normalize('NFC').toLocaleLowerCase('fr');
-function renderSetup(){const n=state.names.length;by('count').textContent=n+(n===1?' participant':' participants');by('empty').hidden=!!n;by('draw').disabled=n<2;by('players').replaceChildren();state.names.forEach((s,i)=>{const li=document.createElement('li'), label=document.createElement('span'),del=document.createElement('button');label.textContent=s;del.className='mini';del.type='button';del.textContent='Retirer';del.setAttribute('aria-label','Retirer '+s);del.onclick=()=>{state.names.splice(i,1);save();by('error').textContent='';renderSetup();by('name').focus()};li.append(label,del);by('players').append(li)})}
+function renderSetup(){
+  const names=participantNames(),count=names.length;
+  const available=isLocal||Boolean(sharedList);
+  by('count').hidden=!available;
+  by('count').textContent=count+(count===1?' participant':' participants');
+  by('empty').hidden=!available||count>0;
+  by('name').disabled=!canEdit();
+  by('add-button').disabled=!canEdit();
+  by('draw').disabled=!canEdit()||count<2;
+  by('players').replaceChildren();
+  for(const name of names){
+    const li=document.createElement('li'),label=document.createElement('span');
+    label.textContent=name;li.append(label);
+    if(isLocal||organizer){
+      const remove=document.createElement('button');
+      remove.className='mini';remove.type='button';remove.textContent='Retirer';
+      remove.setAttribute('aria-label','Retirer '+name);remove.disabled=!canEdit();
+      remove.onclick=async()=>{
+        by('error').textContent='';
+        const index=participantNames().indexOf(name);
+        if(index<0)return;
+        const next=[...participantNames()];next.splice(index,1);
+        if(await changeNames(next))by('name').focus();
+      };
+      li.append(remove);
+    }
+    by('players').append(li);
+  }
+}
 function hide(){by('secret').hidden=true;by('recipient').textContent='';by('person').selectedIndex=0;by('person').disabled=false;by('reveal').hidden=false;by('reveal').disabled=true}
 function progress(){const n=state.seen.length;by('done').textContent=n+' sur '+state.names.length+' ouverts'}
 function render(){const ready=!!state.pairs;by('setup').hidden=ready;by('result').hidden=!ready;if(!ready){renderSetup();return}const sel=by('person');sel.replaceChildren(new Option('Choisir mon nom',''));state.names.forEach((s,i)=>sel.add(new Option(s,String(i))));hide();progress()}
 by('name').addEventListener('input',()=>{by('error').textContent=''});
-by('add').addEventListener('submit',e=>{e.preventDefault();const input=by('name'),name=input.value.trim().replace(/\s+/g,' ');if(!name){by('error').textContent='Saisis un nom.';input.focus();return}if(state.names.some(x=>nameKey(x)===nameKey(name))){by('error').textContent='Ce nom est déjà sur la liste. Ajoute une initiale si besoin.';input.focus();return}state.names.push(name);save();input.value='';by('error').textContent='';renderSetup();input.focus()});
-by('draw').onclick=()=>{if(state.names.length<2||state.pairs)return;state.pairs=drawPairs(state.names.length);state.seen=[];save();render();by('ready').focus()};
+by('add').addEventListener('submit',async e=>{
+  e.preventDefault();if(!canEdit())return;
+  const input=by('name'),name=input.value.trim().replace(/\s+/g,' ');
+  const names=participantNames();
+  if(!name){by('error').textContent='Saisis un nom.';input.focus();return}
+  if(names.some(x=>nameKey(x)===nameKey(name))){by('error').textContent='Ce nom est déjà sur la liste. Ajoute une initiale si besoin.';input.focus();return}
+  by('error').textContent='';
+  if(await changeNames([...names,name])){input.value='';input.focus()}
+});
+by('draw').onclick=()=>{
+  const names=participantNames();
+  if(!canEdit()||names.length<2||state.pairs)return;
+  state.names=[...names];state.pairs=drawPairs(names.length);state.seen=[];save();render();by('ready').focus();
+};
 by('person').onchange=()=>{by('reveal').disabled=by('person').value===''};
 by('reveal').onclick=()=>{const sel=by('person');if(sel.value===''||!state.pairs||!by('secret').hidden)return;const i=Number(sel.value);if(!state.seen.includes(i)){state.seen.push(i);save();progress()}by('recipient').textContent=state.names[state.pairs[i]];by('secret').hidden=false;sel.disabled=true;by('reveal').hidden=true;by('hide').focus()};
 by('hide').onclick=()=>{hide();by('person').focus()};
 function showReset(show){by('reset-check').hidden=!show;by('reset').setAttribute('aria-expanded',String(show))}
 by('reset').onclick=()=>{hide();showReset(true);by('reset-note').focus();by('reset-check').scrollIntoView({block:'nearest'})};
 by('reset-cancel').onclick=()=>{showReset(false);by('reset').focus()};
-by('reset-confirm').onclick=()=>{if(!state.pairs||by('reset-check').hidden)return;showReset(false);state.pairs=null;state.seen=[];save();render();by('name').focus()};
+by('reset-confirm').onclick=()=>{if(!state.pairs||by('reset-check').hidden)return;showReset(false);state.pairs=null;state.seen=[];save();render();if(organizer)refreshList();by('name').focus()};
 by('reset-check').addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();by('reset-cancel').click()}});
-document.addEventListener('visibilitychange',()=>{if(document.hidden&&state.pairs)hide()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&state.pairs)hide();if(!document.hidden&&access&&!state.pairs)refreshList()});
 window.addEventListener('pagehide',()=>{if(state.pairs)hide()});
+window.addEventListener('hashchange',()=>location.reload());
+configureSharing();
 render();
 </script></body></html>
